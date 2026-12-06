@@ -126,6 +126,10 @@
         "MegaHashPool.es": {
         "name": "MegaHashPool",
         "link": "MegaHashPool"    
+      },
+	"FoglePool": {
+        "name": "FoglePool",
+        "link": "FoglePool"
       }
     },
       "payout_addresses": {
